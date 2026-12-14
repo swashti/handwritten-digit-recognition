@@ -1,0 +1,4 @@
+,None,Median,Gaussian,Otsu
+Gaussian,96.41,97.36,97.63,87.52
+Salt-Pepper,95.05,98.06,97.77,94.36
+Blur,98.06,97.51,97.39,98.03
