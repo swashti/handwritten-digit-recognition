@@ -123,11 +123,11 @@ Project/
 How to Run
 
 1. Open the notebook in Google Colab.
-2. For the real handwritten digit test, upload "digits.jpg" in the Colab Files section.
+2. For the real handwritten digit test, upload "digits.jpeg" in the Colab Files section.
 3. Go to Runtime → Run all.
 4. The CNN model will be trained again when the notebook is run from the beginning.
 
-Note: The results may be different when the model is trained again. To get the reported results, upload "cnn_clean.keras" from the "model" folder before running the notebook. The notebook will then load the saved model instead of training a new one.
+Note: The results may be different when the model is trained again. To get the reported results, upload "cnn_clean.keras" from the "module" folder before running the notebook. The notebook will then load the saved model instead of training a new one.
 
 Tools and Technologies
 
